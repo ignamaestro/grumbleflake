@@ -24,3 +24,11 @@ El villano Grumbleflake ha congelado los regalos de Navidad. El pingüino Pip y 
 Ilustraciones generadas con IA (Canva). Voces y música generadas con IA (ElevenLabs). Iconos: [Twemoji](https://github.com/twitter/twemoji) (CC BY 4.0). Tipografías: Baloo 2 y Lilita One (SIL Open Font License).
 
 Uso libre en el aula, sin fines comerciales.
+
+## Grumbleflake's Frozen Words (Cambridge Starters / Movers)
+
+A winter version without Christmas for reviewing Monkey List vocabulary at home, one child at a time.
+
+- Starters: https://ignamaestro.github.io/grumbleflake/words/?l=starters
+- Movers: https://ignamaestro.github.io/grumbleflake/words/?l=movers
+- Teacher page (choose the words and copy a link): https://ignamaestro.github.io/grumbleflake/words/
